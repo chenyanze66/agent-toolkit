@@ -1,3 +1,13 @@
+---
+id: ui-unslop-notes
+kind: doc
+title: unslop 要点速记
+purpose: 色板、间距、字号、排查清单的浓缩版
+keywords: [色板, 间距, 字号, 排查清单, tabular-nums]
+entry: ui-unslop-要点.md
+status: verified
+updated: 2026-12-08
+---
 # unslop 要点（从 references/tokens.md 提炼）
 
 ## 1. 中性色阶（graphite）

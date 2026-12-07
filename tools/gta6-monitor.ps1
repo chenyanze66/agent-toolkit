@@ -1,3 +1,14 @@
+---
+id: gta6-monitor
+kind: tool
+title: GTA6Box 服务端状态采集
+purpose: 每 30 秒采集健康、名额、队头、下载进度并写日志
+keywords: [监控, 健康检查, 队列, 下载进度, 告警]
+entry: gta6-monitor.ps1
+platform: windows
+status: verified
+updated: 2026-12-08
+---
 ﻿# GTA6Box 服务端监控：每 30 秒采一次状态，写日志；发现异常打印 ALERT
 param([int]$IntervalSec = 30, [int]$Rounds = 0, [string]$Log = 'E:\gta6-monitor.log')
 $key = 'C:\Users\Administrator\.ssh\id_ed25519_ecs'

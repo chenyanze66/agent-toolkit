@@ -1,15 +1,12 @@
 # agent-toolkit
 
-Agent 的复用工具与知识库。每个条目都可以被检索（RAG）后直接使用。
-
-## 索引（检索入口）
-
-见 [INDEX.md](INDEX.md)，里面每条都带：名称、用途、关键词、文件路径。
-
-## 目录
+Agent 的复用工具库。**先读 [RULES.md](RULES.md)**（存放与使用规则），再查 [INDEX.md](INDEX.md)（自动生成的检索入口）。
 
 ```
-skills/    可加载的技能（带 SKILL.md 与 references/）
-tools/     可直接运行的脚本
-docs/      规范与要点的浓缩版
+skills/<id>/            可加载技能
+tools/<platform>/<id>/  可运行脚本
+docs/<id>.md            规范与要点
+archive/                已废弃（只移不删）
 ```
+
+索引由 `tools/meta/build-index.ps1` 从文件头 YAML 元数据生成，**不要手改 INDEX.md**。

@@ -1,3 +1,14 @@
+---
+id: cleanup-cache
+kind: tool
+title: 清理客户端缓存
+purpose: 清理半截下载、解压临时目录、旧版本目录，释放磁盘
+keywords: [缓存, 占空间, 磁盘满, 旧版本, part, 清理]
+entry: cleanup-cache.ps1
+platform: windows
+status: verified
+updated: 2026-12-08
+---
 ﻿# 清理客户端缓存：半截下载、解压临时目录、旧版本目录
 # 用法：
 #   tools\cleanup-cache.ps1                    只看不删（打印可回收空间）
