@@ -4,7 +4,7 @@ kind: doc
 title: unslop 要点速记
 purpose: 色板、间距、字号、排查清单的浓缩版
 keywords: [色板, 间距, 字号, 排查清单, tabular-nums]
-entry: ui-unslop-要点.md
+entry: ui-unslop-notes.md
 status: verified
 updated: 2026-12-08
 ---

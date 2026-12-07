@@ -1,6 +1,6 @@
 # agent-toolkit
 
-Agent 的复用工具库。**先读 [RULES.md](RULES.md)**（存放与使用规则），再查 [INDEX.md](INDEX.md)（自动生成的检索入口）。
+Agent 的复用工具库。**任何 agent 先读 [AGENTS.md](AGENTS.md)**（存放与使用规则），再查 [INDEX.md](INDEX.md)（自动生成的检索入口）。
 
 ```
 skills/<id>/            可加载技能

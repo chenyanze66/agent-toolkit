@@ -1,4 +1,12 @@
 ---
+id: unslop
+kind: skill
+title: 去 AI 味的前端设计规范
+purpose: 重做或审查任何界面：后台、落地页、客户端 UI
+keywords: [UI 设计, 界面丑, AI 味, unslop, 配色, 字体, 间距, 排版, dashboard, 重设计]
+entry: SKILL.md
+status: verified
+updated: 2026-12-08
 name: unslop
 description: Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, "New ✨" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.
 license: CC-BY-4.0
