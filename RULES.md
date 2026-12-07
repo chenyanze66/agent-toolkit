@@ -94,3 +94,12 @@ updated: 2026-12-08
 [ ] 脚本跑过一次（或在文件里注明未验证原因）
 [ ] 不含任何密钥
 ```
+
+## 九、启用提交前校验（每台机器装一次）
+
+```bash
+git config core.hooksPath .githooks
+```
+
+之后每次 `git commit` 都会先跑 `tools/meta/validate.ps1`，校验不过直接拒绝提交。
+这只影响本机；别的机器克隆后同样执行上面一条即可启用。

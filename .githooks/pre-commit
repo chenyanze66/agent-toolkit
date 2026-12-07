@@ -1,0 +1,8 @@
+#!/bin/sh
+# 提交前校验工具箱元数据与索引一致性（Windows 下调用 PowerShell）
+if command -v powershell.exe >/dev/null 2>&1; then
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(git rev-parse --show-toplevel)/tools/meta/validate.ps1"
+  exit $?
+fi
+echo "skip: powershell not found"
+exit 0
